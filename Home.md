@@ -3,7 +3,7 @@
 
 ## 📌 Descripción del Proyecto
 
-**EasyRed 3.0** es una aplicación web que facilita la interacción entre estudiantes universitarios para formar grupos de estudio, resolver dudas académicas y fortalecer el aprendizaje colaborativo. La plataforma busca superar barreras como la incompatibilidad de horarios y diferencias en niveles de conocimiento mediante soluciones digitales accesibles y modernas.
+**EasyRed** es una aplicación web que facilita la interacción entre estudiantes universitarios para formar grupos de estudio, resolver dudas académicas y fortalecer el aprendizaje colaborativo. La plataforma busca superar barreras como la incompatibilidad de horarios y diferencias en niveles de conocimiento mediante soluciones digitales accesibles y modernas.
 
 ---
 
