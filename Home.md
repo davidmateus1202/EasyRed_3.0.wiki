@@ -1,5 +1,6 @@
 
-EasyRed 3.0 – Plataforma de Aprendizaje Colaborativo
+EasyRed – Plataforma de Aprendizaje Colaborativo
+
 📌 Descripción del Proyecto
 EasyRed 3.0 es una aplicación web orientada a facilitar la interacción entre estudiantes universitarios para la formación de grupos de estudio, resolución de dudas y fortalecimiento del aprendizaje colaborativo. Esta plataforma busca superar barreras como la incompatibilidad de horarios y las diferencias en niveles de conocimiento mediante soluciones digitales modernas.
 
