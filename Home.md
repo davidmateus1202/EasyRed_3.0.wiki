@@ -1,5 +1,5 @@
 
-# 🧠 EasyRed 3.0 – Plataforma de Aprendizaje Colaborativo
+# 🧠 EasyRed – Plataforma de Aprendizaje Colaborativo
 
 ## 📌 Descripción del Proyecto
 
