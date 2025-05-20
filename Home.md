@@ -1,138 +1,98 @@
 
-EasyRed – Plataforma de Aprendizaje Colaborativo
+# 🧠 EasyRed 3.0 – Plataforma de Aprendizaje Colaborativo
 
-📌 Descripción del Proyecto
-EasyRed 3.0 es una aplicación web orientada a facilitar la interacción entre estudiantes universitarios para la formación de grupos de estudio, resolución de dudas y fortalecimiento del aprendizaje colaborativo. Esta plataforma busca superar barreras como la incompatibilidad de horarios y las diferencias en niveles de conocimiento mediante soluciones digitales modernas.
+## 📌 Descripción del Proyecto
 
-🏗 Arquitectura del Proyecto
-🔹 Visión General
+**EasyRed 3.0** es una aplicación web que facilita la interacción entre estudiantes universitarios para formar grupos de estudio, resolver dudas académicas y fortalecer el aprendizaje colaborativo. La plataforma busca superar barreras como la incompatibilidad de horarios y diferencias en niveles de conocimiento mediante soluciones digitales accesibles y modernas.
+
+---
+
+## 🏗 Arquitectura del Proyecto
+
+### 🔹 Visión General
+
 El sistema permite a los usuarios:
 
-Buscar compañeros de estudio con intereses afines.
+- 🔍 Buscar compañeros de estudio con intereses similares.
+- ⏰ Formar grupos automáticamente según disponibilidad horaria y nivel de conocimiento.
+- 💬 Participar en foros o chats para resolver dudas académicas.
+- 🤝 Construir redes de apoyo para mejorar el rendimiento académico.
 
-Formar grupos automáticamente según compatibilidad horaria y nivel de conocimiento.
+### 🔹 Tecnologías Utilizadas
 
-Participar en foros o espacios de chat para resolver dudas académicas.
+- **Frontend**: Vue.js + TailwindCSS  
+- **Backend**: Laravel + Laravel Sanctum  
+- **Base de Datos**: MySQL  
+- **Gestión de Estado**: Pinia  
+- **Almacenamiento Local**: localStorage
 
-Construir redes de apoyo para mejorar el rendimiento académico.
+---
 
-🔹 Tecnologías Utilizadas
-Frontend: Vue.js + TailwindCSS
+## 🔍 Análisis del Problema
 
-Backend: Laravel + Laravel Sanctum (para autenticación)
+### ❌ Problemática
 
-Base de Datos: MySQL
+Muchos estudiantes universitarios tienen dificultades para encontrar compañeros con quienes estudiar, compartir conocimiento y resolver dudas. Esto limita las oportunidades de aprendizaje colaborativo.
 
-Gestión de estado: Pinia
+### ⚠️ Causas
 
-Almacenamiento local: localStorage para mantener sesiones
+- Falta de plataformas diseñadas para conectar estudiantes con intereses similares.
+- Incompatibilidad de horarios para reunirse presencialmente.
+- Dificultad para identificar el nivel de conocimiento de otros usuarios.
 
-🔍 Análisis del Problema
-❌ Problemática General
-Los estudiantes universitarios enfrentan dificultades al intentar formar comunidades de estudio, especialmente por limitaciones como la falta de plataformas adecuadas, incompatibilidad horaria y dificultad para identificar compañeros con conocimientos similares.
+### 🎯 Efectos
 
-⚠️ Causas Identificadas
-Ausencia de herramientas digitales centradas en el trabajo colaborativo estudiantil.
+- Resolución ineficiente de dudas académicas.
+- Aislamiento académico.
+- Dependencia exclusiva de docentes para aclarar conceptos.
 
-Imposibilidad de coordinar encuentros presenciales por incompatibilidades horarias.
+### 👥 Población Afectada
 
-Falta de información sobre el nivel de conocimiento de otros estudiantes.
+Estudiantes universitarios que desean mejorar su rendimiento mediante el trabajo en equipo y el intercambio de conocimientos.
 
-🎯 Efectos Derivados
-Retardo en la resolución de dudas académicas.
+### 📍 Contexto de Aplicación
 
-Desmotivación por el aislamiento en el proceso de aprendizaje.
+Universidades y plataformas de educación virtual donde se busca fomentar el aprendizaje colaborativo entre pares.
 
-Dependencia excesiva del docente para aclarar conceptos.
+---
 
-👥 Población Afectada
-Estudiantes universitarios de cualquier área del conocimiento que buscan potenciar su aprendizaje a través del trabajo en equipo.
+## 🏆 Importancia de la Solución
 
-📍 Contexto de Aplicación
-Universidades y entornos educativos virtuales donde se requiere una herramienta efectiva para el acompañamiento académico entre pares.
+- 📚 Mejora la comprensión de conceptos.
+- 📈 Potencia el rendimiento académico.
+- 🤝 Fortalece habilidades blandas como liderazgo, comunicación y trabajo en equipo.
 
-🏆 Importancia de la Solución
-EasyRed 3.0 ofrece beneficios clave:
+---
 
-Promueve la comprensión de conceptos mediante el diálogo entre estudiantes.
+## 🚀 Funcionalidades Principales
 
-Mejora el rendimiento académico colectivo.
+- Registro y autenticación de usuarios (Laravel Sanctum).
+- Búsqueda de compañeros según intereses comunes.
+- Creación automática de grupos de estudio.
+- Evaluación del nivel de conocimiento.
+- Chat o foros integrados para discusión académica.
+- Persistencia de sesión con `localStorage`.
 
-Fomenta habilidades blandas como comunicación, liderazgo y trabajo en equipo.
+---
 
-🚀 Funcionalidades Principales
-Sistema de autenticación seguro con Laravel Sanctum.
+## ⚙️ Guía de Instalación y Uso
 
-Registro y login de usuarios con persistencia de sesión.
+### 🔹 Requisitos Previos
 
-Búsqueda de compañeros de estudio por intereses comunes.
+- Node.js y npm instalados.
+- Servidor MySQL configurado.
+- Entorno Laravel funcional.
+- Laravel Sanctum configurado.
 
-Creación automatizada de grupos según horarios compatibles.
+### 🔹 Instalación
 
-Evaluación del nivel de conocimiento para formar grupos equilibrados.
-
-Integración de foros o chats para interacción en tiempo real.
-
-⚙️ Guía de Instalación y Uso
-🔹 Requisitos Previos
-Tener instalado Node.js y npm.
-
-Servidor MySQL configurado.
-
-Laravel y entorno de desarrollo PHP.
-
-Configuración de Laravel Sanctum para autenticación.
-
-🔹 Instalación
-bash
-Copiar
-Editar
+```bash
 # Clonar el repositorio
 git clone https://github.com/TU_USUARIO/EasyRed_3.0.git
 cd EasyRed_3.0
 
-# Instalar dependencias frontend
+# Instalar dependencias (frontend)
 npm install
 
-# Ejecutar el entorno de desarrollo
+# Ejecutar en modo desarrollo
 npm run dev
-📖 Documentación Técnica
-🔹 Estructura del Código
-bash
-Copiar
-Editar
-📁 src/
- ┣ 📂 components/   # Componentes reutilizables como botones, alertas, formularios
- ┣ 📂 pages/        # Páginas como Login, Registro y Panel Principal
- ┣ 📂 stores/       # Gestión de estado con Pinia (UserStore, PosStore)
- ┣ 📂 services/     # Lógica para conectarse con la API
- ┗ 📂 assets/       # Archivos estáticos como imágenes y estilos
-🔹 API Endpoints Clave
-POST /api/v1/auth/login – Iniciar sesión
-
-POST /api/v1/auth/register – Registrar usuario
-
-GET /api/users – Obtener usuarios registrados
-
-POST /api/groups – Crear grupos de estudio
-
-📌 ¿Cómo Contribuir?
-Haz un fork del repositorio.
-
-Crea una nueva rama para tu funcionalidad:
-
-bash
-Copiar
-Editar
-git checkout -b feature-nueva
-Haz commit de tus cambios:
-
-bash
-Copiar
-Editar
-git commit -m "Agregada nueva funcionalidad"
-Envía un Pull Request.
-
-📄 Licencia
-Este proyecto se distribuye bajo la Licencia MIT.
-Puedes usarlo, modificarlo y distribuirlo libremente siempre que se respeten los términos de la licencia.
